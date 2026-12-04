@@ -387,6 +387,16 @@ hash = "3dd8cb8ebd8db5946da9bb635ab1e427000435fcf712f1385214e88d9ebd9ae1"
 metafile = true
 
 [[files]]
+file = "mods/jade-addons.pw.toml"
+hash = "6fb17e32ab3d80cac0fce250a55c6b5314c1330c1689b22f2ed3a84e5263220c"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "4b0a995f7cfa19951ba585aa320a1f4ef1a755a38b608adcff2f9ddd156b195b"
+metafile = true
+
+[[files]]
 file = "mods/joy-of-painting.pw.toml"
 hash = "66dce0f38721829843216d80cbc8e7a95098be6e405b5bfea386becb20cd98d1"
 metafile = true
@@ -710,11 +720,6 @@ metafile = true
 [[files]]
 file = "mods/worldweaver-neoforge.pw.toml"
 hash = "ecac82c61c8c1c0536e522d8fec2627c8c882e52e9afafd54fe10651717bea2c"
-metafile = true
-
-[[files]]
-file = "mods/wthit-forge.pw.toml"
-hash = "bb875b2cf893956cec624c16822ec9b05f1f03feb546f08adf7af7fe853af6bb"
 metafile = true
 
 [[files]]
