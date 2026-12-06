@@ -658,6 +658,11 @@ file = "mods/tfmg-1.21.1-1.3.2a-community.jar"
 hash = "e9e84f7507b0b482d176c7f04eb924ed1396637f480d596a8b2d266fa51640d0"
 
 [[files]]
+file = "mods/torchmaster.pw.toml"
+hash = "de4baeea541da736247e11bb8a90c66cee56e29e0b999af5ecb9fd82391c166f"
+metafile = true
+
+[[files]]
 file = "mods/tough-as-nails.pw.toml"
 hash = "f615375185613c362892ab32d5359e9da1552345e92993feecb48853fa876711"
 metafile = true
