@@ -213,8 +213,8 @@ hash = "4bd3667f570f82fb1480f173ffb6259876f4620de3a085fb8d7a442d214c5b51"
 metafile = true
 
 [[files]]
-file = "mods/curios.pw.toml"
-hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
+file = "mods/curios-api-forge.pw.toml"
+hash = "772d3f6080eb9748f9c3079ba9cbd23ad772fb753a22aeeef735fcaa57baed55"
 metafile = true
 
 [[files]]
@@ -591,7 +591,7 @@ metafile = true
 
 [[files]]
 file = "mods/scorched-guns-neoforged.pw.toml"
-hash = "46ccb3613d536a36b42f37c8ed3f28eff20a63f44bdd6b733e3bd6b75978fdad"
+hash = "cf6829a0c981b45909dd519e8da9ca80d04b850c2ee7bdd1e0821d517f89d0a7"
 metafile = true
 
 [[files]]

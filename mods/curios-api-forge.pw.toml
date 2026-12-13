@@ -1,0 +1,13 @@
+name = "Curios API Forge"
+filename = "curios-forge-9.5.1+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5ae1e19818d58d4d7d937072a2491520f71867fd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9348219
+project-id = 1769866
