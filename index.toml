@@ -59,7 +59,7 @@ metafile = true
 
 [[files]]
 file = "mods/ballistix.pw.toml"
-hash = "39d7283ee08da29fb24ce31949bfff73ac63a73193b11d3ecedf949310636828"
+hash = "373d3ac71223475866fee89518ceeacb7744b4b1b521c02d458074307917a4d5"
 metafile = true
 
 [[files]]
@@ -714,7 +714,7 @@ metafile = true
 
 [[files]]
 file = "mods/voltaic-api.pw.toml"
-hash = "b615e141026861d336f4813b89871fa2fe9eacfcd6bf9a0654572ada0386144f"
+hash = "a02140e66a769623b1a8c5f09021e6ff1f919234cc3177bce98066eee08d0ac1"
 metafile = true
 
 [[files]]
