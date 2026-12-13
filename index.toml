@@ -214,7 +214,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
+hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
 
 [[files]]
