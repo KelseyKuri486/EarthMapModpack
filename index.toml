@@ -591,7 +591,7 @@ metafile = true
 
 [[files]]
 file = "mods/scorched-guns-neoforged.pw.toml"
-hash = "cf6829a0c981b45909dd519e8da9ca80d04b850c2ee7bdd1e0821d517f89d0a7"
+hash = "2c76665d383a0dfb64c7d236eb098dc1d43dd0ea54c86c41b90099f237f7110a"
 metafile = true
 
 [[files]]
