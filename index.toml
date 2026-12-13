@@ -183,6 +183,11 @@ hash = "9b831e115993c10d0e8b3d187584393685ba0abfaa3ab3ca6ee9dfdf6e1a8e70"
 metafile = true
 
 [[files]]
+file = "mods/create-gravity-gun.pw.toml"
+hash = "6f03d40658a71be8742ee984820450865b9dd747c0c74f3c0887647e6feb4ce2"
+metafile = true
+
+[[files]]
 file = "mods/create-jetpack.pw.toml"
 hash = "003a1ba71d0017c0e9db6ec860ac44775d6d691b7865c54db3bbb3a2af6b5e8f"
 metafile = true
@@ -586,7 +591,7 @@ metafile = true
 
 [[files]]
 file = "mods/scorched-guns-neoforged.pw.toml"
-hash = "2c76665d383a0dfb64c7d236eb098dc1d43dd0ea54c86c41b90099f237f7110a"
+hash = "46ccb3613d536a36b42f37c8ed3f28eff20a63f44bdd6b733e3bd6b75978fdad"
 metafile = true
 
 [[files]]
