@@ -213,8 +213,8 @@ hash = "4bd3667f570f82fb1480f173ffb6259876f4620de3a085fb8d7a442d214c5b51"
 metafile = true
 
 [[files]]
-file = "mods/curios-api-forge.pw.toml"
-hash = "772d3f6080eb9748f9c3079ba9cbd23ad772fb753a22aeeef735fcaa57baed55"
+file = "mods/curios.pw.toml"
+hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
 
 [[files]]
