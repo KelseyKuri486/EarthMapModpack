@@ -1,0 +1,13 @@
+name = "Gravity Gun (Reforged)"
+filename = "gravitygunneoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a4b526ded41231a87e36725b4cc3c11f1a740337"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8096417
+project-id = 1544424

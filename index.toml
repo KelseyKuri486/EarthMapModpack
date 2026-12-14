@@ -133,6 +133,11 @@ hash = "e3d0e6da51df08d87c9b88fd6b4011de711d95497263b9ecfd1466cbd34b98d5"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-survival-physics-staff.pw.toml"
+hash = "fd1a6bf689cf7ceefc0aef6ba16fd0875a3df2b768462392136b07ef92d1ef3b"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "d438d05c61167c95de2b282bb3839a290f819f70c9d313c5e61177d69a29c704"
 metafile = true
@@ -180,11 +185,6 @@ metafile = true
 [[files]]
 file = "mods/create-goggles.pw.toml"
 hash = "9b831e115993c10d0e8b3d187584393685ba0abfaa3ab3ca6ee9dfdf6e1a8e70"
-metafile = true
-
-[[files]]
-file = "mods/create-gravity-gun.pw.toml"
-hash = "6f03d40658a71be8742ee984820450865b9dd747c0c74f3c0887647e6feb4ce2"
 metafile = true
 
 [[files]]
@@ -369,6 +369,11 @@ metafile = true
 [[files]]
 file = "mods/gravestone-x-curios-api-compat.pw.toml"
 hash = "37e62ad6e7cde4983ac6c4a4173e7332e0b157f080dd71d615a9aa7423c985d4"
+metafile = true
+
+[[files]]
+file = "mods/gravity-gun-reforged.pw.toml"
+hash = "8cb8399aa267cf1a7839d5201b4ca10373da9dbeb132c936799c063b607bb75b"
 metafile = true
 
 [[files]]
