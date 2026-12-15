@@ -13,6 +13,10 @@ file = "mods/Hilt-1.21.1-1.14.jar"
 hash = "9250b06f442885807c14b1173350a6eb5984c6279748a2d343b44dd229e84e36"
 
 [[files]]
+file = "mods/R.A.G.E_GENERIX_1.1_1.16.5-26.1.jar"
+hash = "1d4bf8e7fd56b93bb6b82fe5acf36c4862263d8ed2498663ab7295f6ec80a06e"
+
+[[files]]
 file = "mods/accessories.pw.toml"
 hash = "39ec3cac812f819f45b88a70f6b83eb8c0e6007e9272bbccfb3f364b421d2631"
 metafile = true
