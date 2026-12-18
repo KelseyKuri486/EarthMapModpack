@@ -446,6 +446,11 @@ hash = "4acb02c7e590ebb510be417e6269e7f07c7b650cf95080cab0daa3005cc8c919"
 metafile = true
 
 [[files]]
+file = "mods/minecraft-comes-alive-reborn.pw.toml"
+hash = "6290483f7f40f29f86fb5b88115e4e39bebd508228de3e0e30bdbd32f513dd01"
+metafile = true
+
+[[files]]
 file = "mods/minecraft-transport-simulator.pw.toml"
 hash = "6bce72fcb1335577357919f9eab8f610b70af65a3571a625c37a02ee42141c56"
 metafile = true
