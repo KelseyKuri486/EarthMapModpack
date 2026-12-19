@@ -202,6 +202,11 @@ hash = "003a1ba71d0017c0e9db6ec860ac44775d6d691b7865c54db3bbb3a2af6b5e8f"
 metafile = true
 
 [[files]]
+file = "mods/create-vehicle-factory-immersive-vehicles-addon.pw.toml"
+hash = "8fddbb50bcb50d6f6978cb506f64f09d1a24272958bd6747a24f31b9456481b6"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
@@ -397,7 +402,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-vehicles-official-content-pack.pw.toml"
-hash = "3dd8cb8ebd8db5946da9bb635ab1e427000435fcf712f1385214e88d9ebd9ae1"
+hash = "7bd244b66732ffad5c2435464b3a6bd2a4de164cf6585e339fa03b950f43390f"
 metafile = true
 
 [[files]]
@@ -467,7 +472,7 @@ metafile = true
 
 [[files]]
 file = "mods/mts-iv-official-automobile-pack.pw.toml"
-hash = "e5a079db01eb9602b9b5b3362dfa25edc5e4bdc60d8b5176895b5ed57b8e831e"
+hash = "fa527f8990ea032ffcae8edec4629af10f7570e1603a421abf89bbad4c3e891b"
 metafile = true
 
 [[files]]
