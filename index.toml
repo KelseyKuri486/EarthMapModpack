@@ -461,7 +461,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-transport-simulator.pw.toml"
-hash = "6bce72fcb1335577357919f9eab8f610b70af65a3571a625c37a02ee42141c56"
+hash = "f2e0a00af073fd0a9e56411073d8d7932826c2709cafdb072230f0c4eaa5c538"
 metafile = true
 
 [[files]]
