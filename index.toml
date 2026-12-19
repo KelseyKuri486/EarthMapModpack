@@ -13,6 +13,10 @@ file = "mods/Hilt-1.21.1-1.14.jar"
 hash = "9250b06f442885807c14b1173350a6eb5984c6279748a2d343b44dd229e84e36"
 
 [[files]]
+file = "mods/MTS-Official-Pack-1.21.1-V30(1).jar"
+hash = "34cb3413a541b35b7d40a02ef63be08b00fd9fd31dc625ca8912965dd9765052"
+
+[[files]]
 file = "mods/R.A.G.E_GENERIX_1.1_1.16.5-26.1.jar"
 hash = "1d4bf8e7fd56b93bb6b82fe5acf36c4862263d8ed2498663ab7295f6ec80a06e"
 
@@ -227,7 +231,7 @@ hash = "6b6683fd8ec53d10d4fbef3b3d53922a1aaa8ef4d2e4b52bb819dc451f5d6b3d"
 metafile = true
 
 [[files]]
-file = "mods/cwfactory-0.10.0.jar"
+file = "mods/cwfactory-0.10.0(1).jar"
 hash = "d4b8d5ad56a78f49a448fdcc1a2e46e671e8028b0a23f554dc1e9f2f618147cf"
 
 [[files]]
@@ -689,11 +693,6 @@ metafile = true
 [[files]]
 file = "mods/tough-as-nails.pw.toml"
 hash = "f615375185613c362892ab32d5359e9da1552345e92993feecb48853fa876711"
-metafile = true
-
-[[files]]
-file = "mods/transport-simulator-official-vehicle-set.pw.toml"
-hash = "e1dea83477cdedb5de2012ed81e30962a8c21abbff45f57a3d2e5efb606b5245"
 metafile = true
 
 [[files]]
