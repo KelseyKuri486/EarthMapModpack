@@ -102,6 +102,11 @@ hash = "c521b55cfba63a5af7eae87138cd0df2a72f177af75087378f0f8d111d56052b"
 metafile = true
 
 [[files]]
+file = "mods/cc-graphics.pw.toml"
+hash = "7e8026ac341a8d802ebe72773927d675349097026d42c35bdf1674cc6b554b74"
+metafile = true
+
+[[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "e42363c32c9b6323eea977283c928cec373bfc415534ec92e9c3367ee8c54256"
 metafile = true
