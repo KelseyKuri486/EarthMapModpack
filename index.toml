@@ -351,6 +351,11 @@ hash = "e717bb275a54a5caadaa7cf82bc34df3589f49402074adf93c31eaac43860313"
 metafile = true
 
 [[files]]
+file = "mods/ftbxaerocompat.pw.toml"
+hash = "b5bc8cf8f7901f6d688c10c7e498ce98b64ed25f0cd12b84422c1377e28b6a2d"
+metafile = true
+
+[[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "c8c107f100252cb671a295df94432980e9b5d8c496c0fd196fda428a48932ef2"
 metafile = true
