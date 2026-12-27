@@ -62,11 +62,6 @@ hash = "1a52b3a6071fa86dc0854189e110e7dd6c27c0944856fee39a781f58275e1cdd"
 metafile = true
 
 [[files]]
-file = "mods/ballistix.pw.toml"
-hash = "373d3ac71223475866fee89518ceeacb7744b4b1b521c02d458074307917a4d5"
-metafile = true
-
-[[files]]
 file = "mods/balm.pw.toml"
 hash = "381f38bf917d9b1030ba3b28b7abfb55fe1ecc17cb93ef34f83b4246bb17c9a5"
 metafile = true
@@ -94,11 +89,6 @@ metafile = true
 [[files]]
 file = "mods/betternether-neoforge.pw.toml"
 hash = "5cc5c66542da3dc20d3f0bf20da7fcc364ed7d2cb3d281210c2c359f2404f21f"
-metafile = true
-
-[[files]]
-file = "mods/blast-craft.pw.toml"
-hash = "c521b55cfba63a5af7eae87138cd0df2a72f177af75087378f0f8d111d56052b"
 metafile = true
 
 [[files]]
@@ -541,11 +531,6 @@ hash = "5b30dafc9e96471978376ee010cec0ddf592377ac94192c9370cb37973e1e95f"
 metafile = true
 
 [[files]]
-file = "mods/pollution-of-the-realms.pw.toml"
-hash = "ef25eba57800ec7720572686639357090b4936b971ed67f871e2b6313ca8b150"
-metafile = true
-
-[[files]]
 file = "mods/polymorph_plus.pw.toml"
 hash = "4b3012b5d80b0befdd4dbd9d3504fe1ea7516b76b2b7344c7f68cc7a7befcc17"
 metafile = true
@@ -730,11 +715,6 @@ metafile = true
 [[files]]
 file = "mods/vista.pw.toml"
 hash = "2b014c52244132a8ab4e74cc681389fb4c2b3d6f2b33b982808375277fd44530"
-metafile = true
-
-[[files]]
-file = "mods/voltaic-api.pw.toml"
-hash = "a02140e66a769623b1a8c5f09021e6ff1f919234cc3177bce98066eee08d0ac1"
 metafile = true
 
 [[files]]
